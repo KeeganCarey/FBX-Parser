@@ -1,0 +1,25 @@
+
+W
+java:S1854":Remove this useless assignment to local variable "other3".(ÁØÐ…8Ææž¹ê2
+W
+java:S1854":Remove this useless assignment to local variable "other2".(Ô™æˆ8Ææž¹ê2
+[
+java:S1854
+"9Remove this useless assignment to local variable "other".(½Ä¢Èþÿÿÿÿ8Ææž¹ê2
+W
+java:S1854	"5Remove this useless assignment to local variable "v".(·áñ«úÿÿÿÿ8Ææž¹ê2
+H
+java:S1481	"&Remove this unused "v" local variable.(·áñ«úÿÿÿÿ8Íæž¹ê2
+L
+java:S1481
+"*Remove this unused "other" local variable.(½Ä¢Èþÿÿÿÿ8×æž¹ê2
+X	java:S125"<This block of commented-out lines of code should be removed.(Š…¯×8×æž¹ê2
+H
+java:S1481"+Remove this unused "other2" local variable.(Ô™æˆ8Ùæž¹ê2
+H
+java:S1481"+Remove this unused "other3" local variable.(ÁØÐ…8Úæž¹ê2
+X	java:S125"<This block of commented-out lines of code should be removed.(Ú°à¬8Ûæž¹ê2
+R
+java:S1128"0Remove this unused import 'Objects.DisplayCube'.(úÉ‘úþÿÿÿÿ8Ûæž¹ê2
+I
+java:S1128",Remove this unused import 'datatypes.Coord'.(ÍêÎ¼8Üæž¹ê2

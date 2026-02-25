@@ -1,0 +1,19 @@
+
+{
+java:S2293)"YReplace the type specification in this constructor call with the diamond operator ("<>").(¾¨Êúüÿÿÿÿ8†ç¹ê2
+W
+java:S1141!"5Extract this nested try block into a separate method.(ôÖ×¼ùÿÿÿÿ8‡ç¹ê2
+>
+java:S1643"Use a StringBuilder instead.(é»‹¦úÿÿÿÿ8‰ç¹ê2
+c
+java:S1075"ARefactor your code to get this URI from a customizable parameter.(‡íÓ‰üÿÿÿÿ8•ç¹ê2
+X	java:S125"<This block of commented-out lines of code should be removed.(˜°ÊŒ8´ç¹ê2
+G	java:S106"+Replace this use of System.out by a logger.(äïÁ—8Äç¹ê2
+L	java:S106;"+Replace this use of System.out by a logger.(å¹ä“ıÿÿÿÿ8Óç¹ê2
+G	java:S106>"+Replace this use of System.err by a logger.(“Æ¸±8Ôç¹ê2
+@
+java:S1128"Remove this duplicated import.(Â¡¢äşÿÿÿÿ8Õç¹ê2
+R
+java:S1128"0Remove this unused import 'java.io.IOException'.(ªº»Úıÿÿÿÿ8îîØê2
+J
+java:S1128".Remove this unused import 'java.util.HashSet'.(Ê‚êX8îîØê2
